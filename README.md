@@ -1,2 +1,1 @@
-# MetaX
-龙虾竞赛
+"# Copilot Project" 
